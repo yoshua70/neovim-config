@@ -13,3 +13,5 @@ vim.o.smartcase = true
 vim.o.incsearch = true
 vim.o.termguicolors = true
 vim.o.signcolumn = 'yes'
+
+vim.diagnostic.config({ virtual_text = true })
