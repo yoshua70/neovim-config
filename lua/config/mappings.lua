@@ -7,3 +7,12 @@ vim.keymap.set('n', '<C-k>', '<C-w>k', { desc = 'Navigate top pane' })
 vim.keymap.set('n', '<C-j>', '<C-w>j', { desc = 'Navigate bottom pane' })
 vim.keymap.set('n', '<C-l>', '<C-w>l', { desc = 'Navigate right pane' })
 vim.keymap.set('n', '<C-h>', '<C-w>h', { desc = 'Navigate left pane' })
+
+vim.keymap.set(
+    'n',
+    '<leader>bf',
+    function()
+        vim.lsp.buf.format({ async = true })
+    end,
+    { desc = 'Format buffer' }
+)
