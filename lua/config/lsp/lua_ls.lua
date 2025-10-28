@@ -5,4 +5,11 @@ return {
         { '.luarc.json', '.luarc.jsonc' },
         '.git',
     },
+    settings = {
+        Lua = {
+            diagnostics = {
+                globals = { 'vim' },
+            },
+        },
+    },
 }
